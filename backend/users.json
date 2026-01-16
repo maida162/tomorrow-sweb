@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1768557712247",
+    "name": "Test User",
+    "email": "test@test.com",
+    "password": "$2a$10$M4hzOg.c4mO3sJp800BPzuRP1lbpv41wH62COmtGswhMbksVawIZW",
+    "createdAt": "2026-01-16T10:01:52.247Z"
+  },
+  {
+    "id": "1768557759989",
+    "name": "maida inam",
+    "email": "maidainam@gmail.com",
+    "password": "$2a$10$tqakdxKSodYPqH2AkO/Ynu5sQcntXWx3nVqd.EEmdN1HTHgGdA7Hu",
+    "createdAt": "2026-01-16T10:02:39.989Z"
+  }
+]
